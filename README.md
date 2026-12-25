@@ -1,23 +1,27 @@
-[![Mateus Monteiro — código, design e visão de produto](./profile-banner-dark.svg)](https://ceomontteiro.github.io/)
+<div align="center">
 
-## Olá, sou o Mateus.
+[![Mateus Monteiro — Desenvolvedor Fullstack Júnior](./profile-banner-dark.svg)](https://ceomontteiro.github.io/)
 
-Desenvolvedor **fullstack júnior**, empreendedor e curioso por natureza. Trabalho com interfaces, APIs e experiências digitais, conectando tecnologia, design e visão de produto.
+<a href="https://ceomontteiro.github.io/"><img src="./btn-portfolio.svg" alt="Portfólio" height="44"></a>&nbsp;&nbsp;<a href="mailto:ceomontteiro@gmail.com"><img src="./btn-email.svg" alt="E-mail" height="44"></a>
 
-**[Explore meu portfólio →](https://ceomontteiro.github.io/)**
+</div>
 
-### Minha caixa de ferramentas
+## Sobre mim
 
-**Frontend** · React, Next.js, TypeScript, JavaScript, HTML, CSS e Tailwind CSS.
+Sou desenvolvedor **fullstack júnior**, empreendedor e curioso por natureza. Trabalho com interfaces, APIs e experiências digitais, conectando tecnologia, design e visão de produto.
 
-**Backend & dados** · Node.js, NestJS, Express, Python, FastAPI, Prisma, PostgreSQL, MongoDB e MySQL.
+## Stack
 
-**Produto & processo** · Figma, UI/UX, Git, APIs REST, arquitetura em camadas e Clean Code.
+| Área | Tecnologias |
+| :-- | :-- |
+| **Frontend** | React · JavaScript · HTML · CSS · Tailwind CSS |
+| **Backend** | Node.js · Express · Python · APIs REST |
+| **Dados** | MongoDB · Prisma |
+| **Design** | Figma · UI · UX |
+| **Versionamento** | Git |
 
-### O que construo
+## Portfólio
 
-**[Fine Form](https://fine-form-3-0.fineformcare.workers.dev/)** — projeto próprio que conecta identidade, experiência digital e operação de um negócio de estética automotiva.
+Conheça mais sobre mim no meu site pessoal.
 
-**APISupplier e APIBuilder** também fazem parte da minha trajetória em backend. Os repositórios originais estão indisponíveis; conto um pouco dessas experiências no portfólio.
-
-[Portfólio](https://ceomontteiro.github.io/) · [E-mail](mailto:ceomontteiro@gmail.com)
+<a href="https://ceomontteiro.github.io/"><img src="./btn-portfolio.svg" alt="Acessar portfólio" height="44"></a>
